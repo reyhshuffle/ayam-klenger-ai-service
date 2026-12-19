@@ -1,0 +1,26 @@
+# Kredensial
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Notebook dan editor
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Artefak yang dibuat ulang oleh scripts/run_pipeline.py
+outputs/*
+!outputs/.gitkeep
+models/*
+!models/.gitkeep
+!models/forecast_model.joblib
