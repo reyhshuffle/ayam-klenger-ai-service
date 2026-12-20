@@ -190,3 +190,8 @@ Skema request, contoh, dan alur integrasi dijelaskan di [docs/api\_integration.m
 
   Skrip ini memeriksa API key, alamat email, nomor telepon, path folder pribadi, dan nama tertentu pada kode, notebook, serta data. Skrip juga memastikan `.env` tidak ikut ter-commit.
 
+## AI Model Artifact
+
+- Model: Ridge Regression
+- Artifact: forecast_model.joblib
+- Download: [Google Drive](https://drive.google.com/drive/folders/1KVD3veFmjriyk7sfxk0OhN9tq6Bq-DGz?usp=sharing)
